@@ -407,7 +407,7 @@ public class MainActivity extends AppCompatActivity {
 
         notify = mySharePerferences.getInt("notify", 0);
 
-        format = mySharePerferences.getInt("format", 0);
+        format = mySharePerferences.getInt("format", 1);
         name = mySharePerferences.getInt("name", 0);
         name2 = mySharePerferences.getInt("name2", 0);
         List<String> extraCmd = getExtraCommands(
